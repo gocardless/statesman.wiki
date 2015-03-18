@@ -1,1 +1,0 @@
-- [Adding a `most_recent` column to an existing state machine](https://github.com/gocardless/statesman/wiki/Adding-a-%60most_recent%60-column-to-an-existing-model)
